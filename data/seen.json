@@ -1,53 +1,5 @@
 {
   "entries": {
-    "f960988d746053a556a331341e9aa956df4cd5b6": {
-      "first_seen": "2026-09-30",
-      "score": 15
-    },
-    "8505bcea1ce1fbd12ae54c096041fae6f27c79e2": {
-      "first_seen": "2026-09-30",
-      "score": 90
-    },
-    "9b9534f4fe483f4bcbdf3efbd23d7cb9db0ea4fc": {
-      "first_seen": "2026-09-30",
-      "score": 0
-    },
-    "3fc74e2ee17f95498562d7ad85fb96a451fcecc5": {
-      "first_seen": "2026-09-30",
-      "score": 68
-    },
-    "c6906b369832b546e16d906c844ffd92ea227399": {
-      "first_seen": "2026-09-30",
-      "score": 52
-    },
-    "ca6612e2bb372cf584fd29f29629375e4c62c7d6": {
-      "first_seen": "2026-09-30",
-      "score": 58
-    },
-    "272eb1c0133d5c2394f352540312dc49b2be9593": {
-      "first_seen": "2026-09-30",
-      "score": 15
-    },
-    "ac5a8442532f4cd95895997d97e501bab416b0ed": {
-      "first_seen": "2026-09-30",
-      "score": 0
-    },
-    "41ed013cde21747b402d2eefa82b73bf720cd44e": {
-      "first_seen": "2026-09-30",
-      "score": 15
-    },
-    "fabced73b8a185ae9cb99bfd7f56ad25eab1345e": {
-      "first_seen": "2026-09-30",
-      "score": 85
-    },
-    "34e3cabea0bd6f3d86bd2f3c0107b277409addc2": {
-      "first_seen": "2026-09-30",
-      "score": 35
-    },
-    "e7b5ac33dd3d64ab3bbcf5d6480250c380f83dd3": {
-      "first_seen": "2026-09-30",
-      "score": 28
-    },
     "74011e956225ad1a5530200c5bdc86059ff2e269": {
       "first_seen": "2026-10-01",
       "score": 38
@@ -1379,6 +1331,22 @@
     "4476d82e26ad4d5904ef427e7584f022f363d2ca": {
       "first_seen": "2026-11-29",
       "score": 85
+    },
+    "3d6b2b7cc4650d96afd14dd23163a2d3b68e8266": {
+      "first_seen": "2026-11-30",
+      "score": 15
+    },
+    "8cd22e968cbbe4533937843cd9c4ea69153b8d62": {
+      "first_seen": "2026-11-30",
+      "score": 90
+    },
+    "679bff54e9eb79938f68d3b74e7e68f479ee26cb": {
+      "first_seen": "2026-11-30",
+      "score": 58
+    },
+    "c0f73eb607c2ed111875d3117a32b39c66e579e8": {
+      "first_seen": "2026-11-30",
+      "score": 48
     }
   }
 }
