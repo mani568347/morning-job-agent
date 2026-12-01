@@ -1,49 +1,5 @@
 {
   "entries": {
-    "74011e956225ad1a5530200c5bdc86059ff2e269": {
-      "first_seen": "2026-10-01",
-      "score": 38
-    },
-    "95412678087c1c2071005a9b5ed5fafc0e61b433": {
-      "first_seen": "2026-10-01",
-      "score": 20
-    },
-    "e62c399d52a0e26b40fb9bd558c23fbeb3459117": {
-      "first_seen": "2026-10-01",
-      "score": 58
-    },
-    "b3c22679f2f928aae51beb815896f0405822333f": {
-      "first_seen": "2026-10-01",
-      "score": 30
-    },
-    "e01a6c3913fabe0dbe99256b23ec71151e527c62": {
-      "first_seen": "2026-10-01",
-      "score": 88
-    },
-    "94899135a2b8f783b701326d1aae72568db9cae0": {
-      "first_seen": "2026-10-01",
-      "score": 82
-    },
-    "b74ae08d3548d27a0c328b0482774c5377b50584": {
-      "first_seen": "2026-10-01",
-      "score": 0
-    },
-    "e4c1c2eca01a955d785cc8a815e4d369f9f672ff": {
-      "first_seen": "2026-10-01",
-      "score": 30
-    },
-    "4b3faf4e19184ad11bf28825f2ddab98877b474d": {
-      "first_seen": "2026-10-01",
-      "score": 88
-    },
-    "f9bf309687c2673aa77c2719cc1b1684d9c89b1a": {
-      "first_seen": "2026-10-01",
-      "score": 48
-    },
-    "f9f58e795ba43914e35f7434b07fd77e6f9a281a": {
-      "first_seen": "2026-10-01",
-      "score": 85
-    },
     "f48f332df673ad1f026e63433f1ce96b349a6bbf": {
       "first_seen": "2026-10-02",
       "score": 88
@@ -1347,6 +1303,10 @@
     "c0f73eb607c2ed111875d3117a32b39c66e579e8": {
       "first_seen": "2026-11-30",
       "score": 48
+    },
+    "8505bcea1ce1fbd12ae54c096041fae6f27c79e2": {
+      "first_seen": "2026-12-01",
+      "score": 0
     }
   }
 }
