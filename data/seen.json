@@ -1,53 +1,5 @@
 {
   "entries": {
-    "42295a3dfb39dde4f3f9e48fe76f5254668341c5": {
-      "first_seen": "2026-10-11",
-      "score": 88
-    },
-    "cc6277c0e25155419c3a3dd18e29103431a2716c": {
-      "first_seen": "2026-10-11",
-      "score": 15
-    },
-    "79508e16d39b7c07b2d56ef77bb757118eb9603e": {
-      "first_seen": "2026-10-11",
-      "score": 30
-    },
-    "6f81b45b2000d30a29e6011a72bcd0ab573d2953": {
-      "first_seen": "2026-10-11",
-      "score": 30
-    },
-    "c90539e20507343c79e7db4062d09570e78b9b1a": {
-      "first_seen": "2026-10-11",
-      "score": 82
-    },
-    "c25289b9f8c0c6a94669bbde9e55353962c9d7aa": {
-      "first_seen": "2026-10-11",
-      "score": 85
-    },
-    "9bf1a85685df6d3cf5362ec2bc48fd44f8253e20": {
-      "first_seen": "2026-10-11",
-      "score": 65
-    },
-    "ea18629d6ccbb34c1070989dbec1c98796d52e39": {
-      "first_seen": "2026-10-11",
-      "score": 0
-    },
-    "6b218791fbb284c35dfd63e1992340be35058638": {
-      "first_seen": "2026-10-11",
-      "score": 30
-    },
-    "948b984f4bb283fb2171ee442c34ba78dff5c0b1": {
-      "first_seen": "2026-10-11",
-      "score": 60
-    },
-    "8905bb957a02401a8a88f1c8d28588f228fff927": {
-      "first_seen": "2026-10-11",
-      "score": 25
-    },
-    "a2c9526bd8a486acddebb847fc57c26cccdd979e": {
-      "first_seen": "2026-10-11",
-      "score": 0
-    },
     "639e8a6f6647f0fe277fc2cba21fededdf51454b": {
       "first_seen": "2026-10-12",
       "score": 83
@@ -1239,6 +1191,22 @@
     "34b79acf2f521d6d5cbfc9f9c5649e566e0d0e13": {
       "first_seen": "2026-12-10",
       "score": 0
+    },
+    "dc60fb13098fa37e4c394b2441dd8e79eb413628": {
+      "first_seen": "2026-12-11",
+      "score": 90
+    },
+    "aa51b2f56fdd9089415bf73c0d4eff72b52e12ff": {
+      "first_seen": "2026-12-11",
+      "score": 82
+    },
+    "a60749f9bd7da40a7c1274ab912663d85ed31423": {
+      "first_seen": "2026-12-11",
+      "score": 92
+    },
+    "79ad31f020962e995d8358a8b0d7fca15d5ea0eb": {
+      "first_seen": "2026-12-11",
+      "score": 70
     }
   }
 }
