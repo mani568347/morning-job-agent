@@ -1,33 +1,5 @@
 {
   "entries": {
-    "7829b6ea9c164bd59dfd6ee188ceee32342735c6": {
-      "first_seen": "2026-10-14",
-      "score": 35
-    },
-    "c12eccf17b1fbfc13c84824116634d2ef32c3246": {
-      "first_seen": "2026-10-14",
-      "score": 74
-    },
-    "22914892e99f30bcc3e1c1145cdfe3e42b122e8c": {
-      "first_seen": "2026-10-14",
-      "score": 25
-    },
-    "92d05e923f9a285baab05961732163cf28e11d1e": {
-      "first_seen": "2026-10-14",
-      "score": 35
-    },
-    "e90d49faea35c3bae739a1afc4d6501f91c27dd8": {
-      "first_seen": "2026-10-14",
-      "score": 72
-    },
-    "24f5cc46f7e01fe8434ed37085053bd544f09d30": {
-      "first_seen": "2026-10-14",
-      "score": 72
-    },
-    "7c78a3f42efb24cb04d8c109ac72909cb5b561a5": {
-      "first_seen": "2026-10-14",
-      "score": 0
-    },
     "1b3563f0d7e0eadae80fcc48b2696e81f5620fd5": {
       "first_seen": "2026-10-15",
       "score": 35
@@ -1175,6 +1147,42 @@
     "07efb1b427c30ec7b2d90a72b81202a71273904b": {
       "first_seen": "2026-12-13",
       "score": 35
+    },
+    "9318e40bd847c0b1b3e77cd59484dacfd86bc00f": {
+      "first_seen": "2026-12-14",
+      "score": 0
+    },
+    "1c1a8a8dae57ffeceb785adbbf6b44fb93dbcf65": {
+      "first_seen": "2026-12-14",
+      "score": 12
+    },
+    "de7776482eb9e725bf57252a4b16640a06564668": {
+      "first_seen": "2026-12-14",
+      "score": 28
+    },
+    "578360229eb8491571e59bb6b4e92c91a1a7cfd2": {
+      "first_seen": "2026-12-14",
+      "score": 0
+    },
+    "8cf417283ec400e24bf0863125292cf794e75984": {
+      "first_seen": "2026-12-14",
+      "score": 0
+    },
+    "78eed3d0fbfc02e3cb281d1073a9b38e9353f63f": {
+      "first_seen": "2026-12-14",
+      "score": 0
+    },
+    "89a52df4c67116d2cc16f8c8e287699a921e1740": {
+      "first_seen": "2026-12-14",
+      "score": 0
+    },
+    "3c0e74e333f26eab7cc911980e52a7f504972166": {
+      "first_seen": "2026-12-14",
+      "score": 0
+    },
+    "274ceb190d71c9e21b94ac31d079bb29a3e316a0": {
+      "first_seen": "2026-12-14",
+      "score": 0
     }
   }
 }
